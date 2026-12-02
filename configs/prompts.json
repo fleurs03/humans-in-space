@@ -1,0 +1,16 @@
+{
+ "cot": {
+  "source": "Closing of every thinking request: the chain-of-thought prompt of MMMU-Pro (standard CoT setting), without its first sentence, which the lead already says.",
+  "closing": "The last line of your response should be of the following format: 'Answer: $LETTER' (without quotes) where LETTER is one of options. Think step by step before answering."
+ },
+ "internvl35_r1": {
+  "source": "The CoT closing, plus the system prompt that turns on InternVL3.5's thinking mode (R1_SYSTEM_PROMPT of VLMEvalKit, vlmeval/vlm/internvl/internvl_chat.py), as its model card says.",
+  "system": "You are an AI assistant that rigorously follows this response protocol:\n\n1. First, conduct a detailed analysis of the question. Consider different angles, potential solutions, and reason through the problem step-by-step. Enclose this entire thinking process within <think> and </think> tags.\n\n2. After the thinking section, provide a clear, concise, and direct answer to the user's question. Separate the answer from the think section with a newline.\n\nEnsure that the thinking process is thorough but remains focused on the query. The final answer should be standalone and not reference the thinking section.",
+  "closing": "The last line of your response should be of the following format: 'Answer: $LETTER' (without quotes) where LETTER is one of options. Think step by step before answering."
+ },
+ "vst7b_cot": {
+  "source": "The CoT closing, plus the system prompt that turns on VST-7B-RL's thinking (model card of rayruiyang/VST-7B-RL).",
+  "system": "You are a helpful assistant. You should first think about the reasoning process in the mind and then provide the user with the answer. The reasoning process is enclosed within <think> </think> tags, i.e. <think> reasoning process here </think> answer here.",
+  "closing": "The last line of your response should be of the following format: 'Answer: $LETTER' (without quotes) where LETTER is one of options. Think step by step before answering."
+ }
+}
